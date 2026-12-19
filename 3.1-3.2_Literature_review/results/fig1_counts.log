@@ -1,0 +1,16 @@
+wrote 3.1-3.2_Literature_review/results/fig1_SA_methods_and_l_treatment.png (17.0 cm wide)
+
+Method family counts:
+  oat          n=19  (28%)
+  local        n=14  (21%)
+  global       n= 9  (13%)
+  inverse      n= 6  (9%)
+  monte_carlo  n= 6  (9%)
+  qualitative  n=14  (21%)
+
+Treatment of l (63 of 68 studies; 5 do not consider l):
+  fixed          n=26  (41%)
+  low            n=16  (25%)
+  not_quantified n= 9  (14%)
+  high           n= 8  (13%)
+  mixed          n= 4  (6%)

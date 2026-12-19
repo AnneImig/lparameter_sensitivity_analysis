@@ -1,0 +1,69 @@
+﻿No.,Study,Treatment of l,Note
+1,Ali et al. (2023),"Fixed at Mualem default (l = 0.5), excluded from SA",–
+2,Hayek (2024),Effect not quantified,l prescribed per soil in an analytical solution; not in SA
+3,Qu et al. (2015),"Fixed at Mualem default (l = 0.5), excluded from SA",–
+4,Rocha et al. (2006),Low / negligible sensitivity,Not sensitive to a 1 % perturbation
+5,Léger et al. (2020),Effect not quantified,"Fitted (0.25 to >12); one-at-a-time ±2 changes GPR travel times, but l is correlated with n and poorly constrained"
+6,Dedyulina et al. (2020),High / dominant sensitivity,Very sensitive
+7,Vrugt et al. (2003),"Fixed at Mualem default (l = 0.5), excluded from SA",–
+8,Seki et al. (2023),Effect not quantified,"Fitted (as p); the study varies which conductivity exponents are fitted, not the sensitivity to l"
+9,Crescenzo et al. (2024),High / dominant sensitivity,"One-at-a-time: l strongly controls the timing and rate of the wetting front, not the initial or final state"
+10,Simhayov et al. (2018),Effect not quantified,Fitted (l = 10)
+11,Cuenca et al. (1996),Effect not quantified,"Importance mentioned, not quantified"
+12,Assouline (2001),Texture- or moisture-dependent,0.5 replaced by a soil-dependent exponent
+13,Bitterlich et al. (2004),"Fixed at Mualem default (l = 0.5), excluded from SA",–
+14,Chevalier et al. (2015),"Fixed at Mualem default (l = 0.5), excluded from SA",–
+15,Finsterle and Faybishenko (1999),Effect not quantified,0.5 as base case; estimated −0.39; fitting l was needed for the VGM model to match the data
+16,Finsterle and Pruess (1995),"Fixed at Mualem default (l = 0.5), excluded from SA","Fixed (0.5 wetting, 0.333 non-wetting phase)"
+17,Hu et al. (2017),"Fixed at Mualem default (l = 0.5), excluded from SA",–
+18,Lambot et al. (2006),High / dominant sensitivity,Sensitive
+19,Lambot et al. (2002),Low / negligible sensitivity,Local sensitivity: least sensitive (n > α > Ks > l); fixed at 0.5 for the laboratory sand
+20,Oh et al. (2015),Effect not quantified,Fitted for Korean residual soils (−4.3 to −1.5); no sensitivity analysis of l
+21,Pradelle et al. (2016),"Fixed at Mualem default (l = 0.5), excluded from SA",–
+22,Werisch et al. (2014),Effect not quantified,Compared l = 0.5 with fitted l (−5.9 to 1.62); 0.5 judged unsuitable
+23,Iden et al. (2015),"Fixed at Mualem default (l = 0.5), excluded from SA",–
+24,Vogel and Cislerova (1988),"Fixed at Mualem default (l = 0.5), excluded from SA","Fixed at 0.5, regarded as empirical"
+25,Wang et al. (2015a),High / dominant sensitivity,Sensitive
+26,Wang et al. (2015b),"Fixed at Mualem default (l = 0.5), excluded from SA",–
+27,Wang et al. (2009),Low / negligible sensitivity,Same direction of effect as n but much weaker; set to 0.5; negative l gave mass-balance errors
+28,Zurmühl and Durner (1998),"Fixed at Mualem default (l = 0.5), excluded from SA",Fixed at 0.5 in the optimization
+29,Kelleners et al. (2005),Low / negligible sensitivity,Among the least sensitive (n > α > θs > Ks > l > θr)
+30,Dettmann et al. (2014),Texture- or moisture-dependent,"Sensitive over the full pressure-head range, less in the wet range"
+31,Fischer and Celia (1999),"Fixed at Mualem default (l = 0.5), excluded from SA",–
+32,Wang et al. (2017),"Fixed at Mualem default (l = 0.5), excluded from SA",–
+33,Park et al. (2014),Effect not quantified,0.5 replaced by −2.5 for Korean residual soils; no SA of l
+34,Durner et al. (1999),High / dominant sensitivity,Identifiable and sensitive (multistep outflow)
+35,Zurmühl (1996),High / dominant sensitivity,"Sensitivity coefficients for l; identifiable with multistep outflow, less so with one-step"
+36,Coppola et al. (2009),Low / negligible sensitivity,"Monte Carlo relative importance: below β, n and α; process-dependent"
+37,El-Sadek and Vázquez (2012),Low / negligible sensitivity,Not sensitive
+38,Hégo et al. (2021),Low / negligible sensitivity,Very low sensitivity
+39,Hégo et al. (2025),Texture- or moisture-dependent,"Seasonal: negligible when wet, moderate when dry"
+40,Rosenbom et al. (2009),Not counted (l not considered),"Diffusion tortuosity only, not l"
+41,Ward and Zhang (2007),Low / negligible sensitivity,Not sensitive
+42,Kotlar et al. (2019),Texture- or moisture-dependent,"High for sand, lower for silt, not significant for clay"
+43,Kuhl et al. (2018),"Fixed at Mualem default (l = 0.5), excluded from SA",–
+44,Cheviron and Coquet (2009),Low / negligible sensitivity,Very low sensitivity at all sites
+45,Minasny et al. (2004),"Fixed at Mualem default (l = 0.5), excluded from SA",–
+46,McCarter and Price (2014),Low / negligible sensitivity,l lowered by 2 for one moss species: small effect compared with K(h)
+47,Corona and Ge (2022),Low / negligible sensitivity,"Little effect; calibrated to −2, left out of SA"
+48,Ma and Shao (2008),"Fixed at Mualem default (l = 0.5), excluded from SA",–
+49,Sutton and Price (2020),Low / negligible sensitivity,Not sensitive
+50,Maleknia et al. (2025),"Fixed at Mualem default (l = 0.5), excluded from SA",–
+51,Moua et al. (2023),"Fixed at Mualem default (l = 0.5), excluded from SA",–
+52,Mohammadi et al. (2009),Low / negligible sensitivity,"Small influence, then fixed at 0.5"
+53,Romano et al. (2011),High / dominant sensitivity,Strong influence on K (as τ)
+54,Jarvis et al. (1991),Not counted (l not considered),l not included
+55,Dury et al. (1999),Not counted (l not considered),"Gas-permeability tortuosity only, not l"
+56,Larsbo and Jarvis (2006),Low / negligible sensitivity,Very low sensitivity
+57,Moezzibadi et al. (2019),"Fixed at Mualem default (l = 0.5), excluded from SA",–
+58,Rezaei et al. (2016),"Fixed at Mualem default (l = 0.5), excluded from SA",–
+59,Sprenger et al. (2015),"Fixed at Mualem default (l = 0.5), excluded from SA",–
+60,Turco et al. (2017),"Fixed at Mualem default (l = 0.5), excluded from SA",–
+61,Boufadel et al. (2011),Not counted (l not considered),l not explicitly included
+62,Lassabatere et al. (2021),"Fixed at Mualem default (l = 0.5), excluded from SA",–
+63,Cui et al. (2026),Not counted (l not considered),l not included
+64,Andreasen et al. (2013),"Fixed at Mualem default (l = 0.5), excluded from SA",PTF estimates negative; fixed at 0.5 for calibration
+65,Bancheri et al. (2021),High / dominant sensitivity,Most influential (≈ 60 % of travel-time variance)
+66,Cohen et al. (2024),"Fixed at Mualem default (l = 0.5), excluded from SA",–
+67,Peeters and Janssen (2026),Low / negligible sensitivity,Sampled with the other parameters (Sobol sequence): no notable influence on runoff or temperature
+68,Nicotera et al. (2010),Low / negligible sensitivity,"Fitted; less influential than n, θr, θs"
